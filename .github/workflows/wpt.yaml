@@ -34,6 +34,7 @@ jobs:
           --test-type=reftest --log-wptreport ${{ runner.temp }}/wpt_report_${{ matrix.current-chunk }}.json \
           --this-chunk=${{ matrix.current-chunk }} \
           --total-chunks=${{ matrix.total-chunks }} \
+          --chunk-type=hash \
           --no-fail-on-unexpected \
           --include-file ../includedTests
 
